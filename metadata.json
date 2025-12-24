@@ -1,0 +1,5 @@
+{
+  "name": "Production Progress Tracker",
+  "description": "A comprehensive production progress update system for tracking POs, work orders, and manufacturing milestones.",
+  "requestFramePermissions": []
+}
